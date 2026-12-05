@@ -1,0 +1,1 @@
+- 2026-12-05: Added comprehensive unit tests for policy enforcement and cryptographic log chain validation to ensure safety rule adherence and tamper-evidence.
